@@ -1,0 +1,16 @@
+{
+  "name": "skypath",
+  "version": "1.0.0",
+  "description": "Minimalist flight tracker for travelers and families, INST 377 Final Project",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"No automated tests, see Developer Manual for manual testing steps\" && exit 0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.3"
+  },
+  "devDependencies": {
+    "vercel": "^50.41.0"
+  }
+}

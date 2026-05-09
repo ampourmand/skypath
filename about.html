@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyPath, About</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-slate-50 min-h-screen">
+
+  <header class="bg-slate-900 text-white shadow-lg">
+    <div class="max-w-3xl mx-auto px-4 py-4 flex items-center gap-4">
+      <a href="index.html" class="text-slate-400 hover:text-white transition-colors flex items-center gap-1.5 text-sm font-medium">
+        ← Back to Map
+      </a>
+      <div class="h-4 w-px bg-slate-700"></div>
+      <div class="flex items-center gap-2">
+        <span class="text-xl">✈</span>
+        <span class="font-bold text-lg tracking-tight">SkyPath</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-12 space-y-12">
+
+    <section class="text-center">
+      <div class="inline-flex items-center justify-center w-16 h-16 bg-sky-100 rounded-2xl mb-6">
+        <span class="text-3xl">✈</span>
+      </div>
+      <h1 class="text-4xl font-black text-slate-900 mb-3">SkyPath</h1>
+      <p class="text-xl text-slate-500 font-medium max-w-md mx-auto leading-relaxed">
+        A simple way to track any flight.
+      </p>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+      <h2 class="text-xl font-bold text-slate-900 mb-4">What is SkyPath?</h2>
+      <p class="text-slate-600 leading-relaxed mb-4">
+        SkyPath is a flight tracker I built for my INST 377 final project. You type in a flight number,
+        it shows you where the plane is on a map, and gives you the gate, status, and delay info in one card.
+      </p>
+      <p class="text-slate-600 leading-relaxed">
+        Most flight trackers are cluttered with ads and stuff you don't need. I wanted something cleaner,
+        just the info that actually matters when you're at the airport or picking someone up.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-xl font-bold text-slate-900 mb-6">Who would use this</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+          <div class="text-3xl mb-3">🧳</div>
+          <h3 class="font-bold text-slate-900 mb-2">Travelers</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Checking your own flight before you leave for the airport, gate, delay, departure time.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+          <div class="text-3xl mb-3">👨‍👩‍👧</div>
+          <h3 class="font-bold text-slate-900 mb-2">Families picking up</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Knowing when to leave to pick someone up, estimated landing time and baggage carousel.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-6">
+          <div class="text-3xl mb-3">🔭</div>
+          <h3 class="font-bold text-slate-900 mb-2">Aviation fans</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Looking up specific flights, routes, and airlines without a cluttered interface getting in the way.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-slate-900 text-white rounded-2xl p-8">
+      <h2 class="text-xl font-bold mb-4">How it works</h2>
+      <ul class="space-y-3">
+        <li class="flex items-start gap-3">
+          <span class="text-sky-400 font-bold mt-0.5">→</span>
+          <span class="text-slate-300 text-sm">Search a flight number (like AA1004 or TK7)</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-sky-400 font-bold mt-0.5">→</span>
+          <span class="text-slate-300 text-sm">The app calls Aviationstack to get live flight data</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-sky-400 font-bold mt-0.5">→</span>
+          <span class="text-slate-300 text-sm">A marker gets placed on the map at the airport location</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-sky-400 font-bold mt-0.5">→</span>
+          <span class="text-slate-300 text-sm">An info card slides up with gate, status, and delay details</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-sky-400 font-bold mt-0.5">→</span>
+          <span class="text-slate-300 text-sm">Recent searches are saved to Supabase and shown as chips</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+      <h2 class="text-xl font-bold text-slate-900 mb-6">Built with</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Leaflet.js</div>
+          <div class="text-slate-500 text-xs">Map with flight markers</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Chart.js</div>
+          <div class="text-slate-500 text-xs">Scheduled vs actual time charts</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Aviationstack</div>
+          <div class="text-slate-500 text-xs">Flight data API</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Supabase</div>
+          <div class="text-slate-500 text-xs">Stores recent searches</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Vercel</div>
+          <div class="text-slate-500 text-xs">Hosting + serverless functions</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-4">
+          <div class="font-bold text-slate-800 text-sm mb-1">Tailwind CSS</div>
+          <div class="text-slate-500 text-xs">Styling</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="text-center pb-4">
+      <a href="index.html" class="bg-sky-500 hover:bg-sky-400 text-white font-bold px-8 py-3.5 rounded-xl text-sm transition-colors inline-block">
+        ✈ Open the Map
+      </a>
+    </section>
+
+  </main>
+</body>
+</html>
