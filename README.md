@@ -2,6 +2,8 @@
 
 A flight tracker web app built for INST 377. Type a flight number, see it on a map, get the gate and delay info.
 
+**Live Vercel app:** https://skypath-nu.vercel.app/
+
 ---
 
 ## Description
